@@ -98,7 +98,7 @@ INSERT INTO player_statistics (player_id, match_id, goals, assists, yellow_cards
 (5, 2, 3, 0, 0, 9.0),
 (1, 4, 0, 0, 3, 5.0);
 
--- Câu 2
+-- Phần 2
 UPDATE players
 SET 
     salary = salary * 1.15
@@ -128,7 +128,12 @@ WHERE
         AND stadium LIKE 'S%';
         
 --  Câu 3 
-SELECT match_id, stadium, match_date FROM matches ORDER BY match_date DESC LIMIT 3 OFFSET 2;
+SELECT 
+    match_id, stadium, match_date
+FROM
+    matches
+ORDER BY match_date DESC
+LIMIT 3 OFFSET 2;
 
 -- Phần 5
 -- Câu 1
